@@ -1,0 +1,148 @@
+{
+  "methodology": "V4: device_os target encoding (OOF), +derived features, ADASYN(0.2), threshold by F2, anomaly score, temporal split",
+  "best_threshold": 0.07346490770578384,
+  "threshold_selection": {
+    "best_threshold": 0.07346490770578384,
+    "best_f2": 0.33747693502931275,
+    "precision_at_best": 0.15454747609517455,
+    "recall_at_best": 0.4793103448275862
+  },
+  "feature_engineering_state": {
+    "dropped_columns": [
+      "device_fraud_count",
+      "device_os"
+    ],
+    "added_columns_hint": "See feature_engineering_v4.py; includes device_os_te, velocity ratios, composite risk_score, etc."
+  },
+  "metrics": {
+    "train": {
+      "auc": 0.978550682580309,
+      "pr_auc": 0.4750268611348685,
+      "roc_auc": 0.978550682580309,
+      "classification_report": {
+        "0": {
+          "precision": 0.9941385852151237,
+          "recall": 0.9956509472089553,
+          "f1-score": 0.9948941914681374,
+          "support": 786838.0
+        },
+        "1": {
+          "precision": 0.5079091170549324,
+          "recall": 0.43332106490001226,
+          "f1-score": 0.4676597153260509,
+          "support": 8151.0
+        },
+        "accuracy": 0.9898853946406806,
+        "macro avg": {
+          "precision": 0.751023851135028,
+          "recall": 0.7144860060544838,
+          "f1-score": 0.7312769533970942,
+          "support": 794989.0
+        },
+        "weighted avg": {
+          "precision": 0.989153288066391,
+          "recall": 0.9898853946406806,
+          "f1-score": 0.9894884711185048,
+          "support": 794989.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          783416,
+          3422
+        ],
+        [
+          4619,
+          3532
+        ]
+      ],
+      "threshold": 0.07346490770578384
+    },
+    "val": {
+      "auc": 0.9084996164561322,
+      "pr_auc": 0.1970130177294005,
+      "roc_auc": 0.9084996164561322,
+      "classification_report": {
+        "0": {
+          "precision": 0.9927173462202544,
+          "recall": 0.9643733953035102,
+          "f1-score": 0.9783401223447994,
+          "support": 106718.0
+        },
+        "1": {
+          "precision": 0.15454747609517455,
+          "recall": 0.4793103448275862,
+          "f1-score": 0.23373129308895238,
+          "support": 1450.0
+        },
+        "accuracy": 0.9578710894164633,
+        "macro avg": {
+          "precision": 0.5736324111577145,
+          "recall": 0.7218418700655482,
+          "f1-score": 0.6060357077168759,
+          "support": 108168.0
+        },
+        "weighted avg": {
+          "precision": 0.981481617430951,
+          "recall": 0.9578710894164633,
+          "f1-score": 0.9683585861934332,
+          "support": 108168.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          102916,
+          3802
+        ],
+        [
+          755,
+          695
+        ]
+      ],
+      "threshold": 0.07346490770578384
+    },
+    "test": {
+      "auc": 0.8857870989930322,
+      "pr_auc": 0.1694428458291444,
+      "roc_auc": 0.8857870989930322,
+      "classification_report": {
+        "0": {
+          "precision": 0.9915942961295164,
+          "recall": 0.9693025205680449,
+          "f1-score": 0.9803217001881442,
+          "support": 95415.0
+        },
+        "1": {
+          "precision": 0.18024069409459836,
+          "recall": 0.45098039215686275,
+          "f1-score": 0.2575484903019396,
+          "support": 1428.0
+        },
+        "accuracy": 0.9616595933624527,
+        "macro avg": {
+          "precision": 0.5859174951120574,
+          "recall": 0.7101414563624538,
+          "f1-score": 0.6189350952450419,
+          "support": 96843.0
+        },
+        "weighted avg": {
+          "precision": 0.9796304686592205,
+          "recall": 0.9616595933624527,
+          "f1-score": 0.9696640363020864,
+          "support": 96843.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          92486,
+          2929
+        ],
+        [
+          784,
+          644
+        ]
+      ],
+      "threshold": 0.07346490770578384
+    }
+  }
+}

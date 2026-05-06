@@ -1,0 +1,33 @@
+column,role,dtype,missing_rate_raw,missing_rate_with_sentinel,nunique,notes
+fraud_bool,target,int64,0.0,0.0,2,
+income,feature_numeric,float64,0.0,0.0,9,
+name_email_similarity,feature_numeric,float64,0.0,0.0,998861,
+prev_address_months_count,feature_numeric,int64,0.0,0.71292,374,-1 treated as missing
+current_address_months_count,feature_numeric,int64,0.0,0.004254,423,-1 treated as missing
+customer_age,feature_numeric,int64,0.0,0.0,9,
+days_since_request,feature_numeric,float64,0.0,0.0,989330,
+intended_balcon_amount,feature_numeric,float64,0.0,0.0,994971,
+payment_type,feature_categorical,object,0.0,0.0,5,
+zip_count_4w,feature_numeric,int64,0.0,0.0,6306,
+velocity_6h,feature_numeric,float64,0.0,0.0,998687,
+velocity_24h,feature_numeric,float64,0.0,0.0,998940,
+velocity_4w,feature_numeric,float64,0.0,0.0,998318,
+bank_branch_count_8w,feature_numeric,int64,0.0,0.0,2326,
+date_of_birth_distinct_emails_4w,feature_numeric,int64,0.0,0.0,40,
+employment_status,feature_categorical,object,0.0,0.0,7,
+credit_risk_score,feature_numeric,int64,0.0,0.000488,551,-1 treated as missing
+email_is_free,feature_numeric,int64,0.0,0.0,2,
+housing_status,feature_categorical,object,0.0,0.0,7,
+phone_home_valid,feature_numeric,int64,0.0,0.0,2,
+phone_mobile_valid,feature_numeric,int64,0.0,0.0,2,
+bank_months_count,feature_numeric,int64,0.0,0.253635,33,-1 treated as missing
+has_other_cards,feature_numeric,int64,0.0,0.0,2,
+proposed_credit_limit,feature_numeric,float64,0.0,0.0,12,
+foreign_request,feature_numeric,int64,0.0,0.0,2,
+source,feature_categorical,object,0.0,0.0,2,
+session_length_in_minutes,feature_numeric,float64,0.0,0.002015,994887,-1 treated as missing
+device_os,feature_categorical,object,0.0,0.0,5,
+keep_alive_session,feature_numeric,int64,0.0,0.0,2,
+device_distinct_emails_8w,feature_numeric,int64,0.0,0.000359,4,-1 treated as missing
+device_fraud_count,feature_numeric,int64,0.0,0.0,1,
+month,feature_numeric,int64,0.0,0.0,8,

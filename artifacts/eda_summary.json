@@ -1,0 +1,20 @@
+{
+  "shape": [
+    1000000,
+    32
+  ],
+  "target": "fraud_bool",
+  "fraud_rate": 0.011029,
+  "n_numeric": 26,
+  "n_categorical": 5,
+  "sentinel_minus_one_cols": [
+    "prev_address_months_count",
+    "current_address_months_count",
+    "credit_risk_score",
+    "bank_months_count",
+    "session_length_in_minutes",
+    "device_distinct_emails_8w"
+  ],
+  "missing_max_rate": 0.71292,
+  "data_dictionary_path": "data_dictionary.csv"
+}
